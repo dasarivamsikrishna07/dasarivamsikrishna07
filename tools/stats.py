@@ -17,7 +17,7 @@ import urllib.request
 from collections import Counter
 from datetime import UTC, date, datetime
 
-from build import ACCENT, ACCENT_TEXT, GRID_MAJOR, INK, INK_SOFT, OUT, PANEL, esc, paper, svg
+from build import ACCENT, ACCENT_TEXT, BLUE, GRID_MAJOR, INK, INK_SOFT, OUT, PANEL, esc, paper, svg
 
 USER = "dasarivamsikrishna07"
 
@@ -39,7 +39,7 @@ query($login: String!) {
 """
 
 LEVEL_OPACITY = {"FIRST_QUARTILE": 0.28, "SECOND_QUARTILE": 0.5, "THIRD_QUARTILE": 0.75, "FOURTH_QUARTILE": 1.0}
-LANG_COLORS = [ACCENT, INK, INK_SOFT, "#4C5A75", "#2E3A57"]
+LANG_COLORS = [ACCENT, BLUE, INK, INK_SOFT, "#2E3A57"]
 
 
 def token() -> str:
