@@ -330,6 +330,7 @@ def main() -> None:
         "div-work.svg": divider("02", "SELECTED WORK"),
         "div-builds.svg": divider("03", "SMALLER BUILDS"),
         "div-bom.svg": divider("04", "BILL OF MATERIALS"),
+        "div-log.svg": divider("05", "FIELD LOG"),
         "sheet-ragops.svg": sheet(
             "02", "RAG · EVALUATION · LLMOPS", "RAGOps Lab",
             ["A RAG assistant that confidently quotes last year's policy,",
