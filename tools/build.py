@@ -12,14 +12,16 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
-# Night blueprint. Contrast on PAPER: INK 15:1, INK_SOFT 6.4:1, ACCENT 6.6:1.
+# Night blueprint in suit colours. Contrast on PAPER: INK 15:1, INK_SOFT 6.4:1,
+# ACCENT (crimson) 5.3:1, BLUE 5.0:1.
 PAPER = "#0B1220"
 GRID_MINOR = "#121B2C"
 GRID_MAJOR = "#1B2740"
 INK = "#DCE6F2"
 INK_SOFT = "#8B98AD"
-ACCENT = "#FF6B2C"
-ACCENT_TEXT = "#FF7A3D"
+ACCENT = "#FF3B4E"
+ACCENT_TEXT = "#FF5A6A"
+BLUE = "#4F7DFF"
 PANEL = "#1A2540"  # raised surface for headers and cards
 
 MONO = "ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace"
@@ -30,6 +32,8 @@ STYLE = f"""
   .serif {{ font-family: {SERIF}; }}
   .label {{ font-family: {MONO}; font-size: 13px; letter-spacing: 3px; fill: {INK_SOFT}; }}
   .tag {{ font-family: {MONO}; font-size: 13px; letter-spacing: 3px; fill: {ACCENT_TEXT}; }}
+  .bob {{ animation: bob 3.2s ease-in-out infinite; }}
+  @keyframes bob {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(6px); }} }}
   .flow {{ stroke-dasharray: 6 6; animation: march 1.2s linear infinite; }}
   .pulse {{ animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }}
   .draw {{ stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 2.2s ease-out .3s forwards; }}
@@ -37,7 +41,7 @@ STYLE = f"""
   @keyframes pulse {{ 0%,100% {{ opacity: .25; transform: scale(.85); }} 50% {{ opacity: 1; transform: scale(1.15); }} }}
   @keyframes draw {{ to {{ stroke-dashoffset: 0; }} }}
   @media (prefers-reduced-motion: reduce) {{
-    .flow, .pulse {{ animation: none; }}
+    .flow, .pulse, .bob {{ animation: none; }}
     .draw {{ animation: none; stroke-dashoffset: 0; }}
     .motion {{ display: none; }}
   }}
@@ -85,6 +89,37 @@ def paper(w: int, h: int, ticks: bool = True) -> str:
     return "\n".join(p)
 
 
+def web(ax, ay, radius, a0, a1, spokes=7, rings=6, opacity=0.32):
+    """An orb web anchored at (ax, ay), fanning from angle a0 to a1 (degrees).
+
+    Spokes radiate from the anchor; each ring is a chain of strands that sag
+    toward the anchor, which is what makes it read as silk, not a grid.
+    """
+    import math
+
+    pts = []
+    for i in range(spokes):
+        a = math.radians(a0 + (a1 - a0) * i / (spokes - 1))
+        pts.append((math.cos(a), math.sin(a)))
+    g = [f'<g opacity="{opacity}" fill="none" stroke="{INK}" stroke-linecap="round">']
+    for cx, cy in pts:
+        g.append(f'<path d="M{ax} {ay}L{ax + cx * radius:.1f} {ay + cy * radius:.1f}" stroke-width="1.1"/>')
+    for k in range(1, rings + 1):
+        r = radius * (k / rings) ** 0.92
+        d = []
+        for i, (cx, cy) in enumerate(pts):
+            x, y = ax + cx * r, ay + cy * r
+            if i == 0:
+                d.append(f"M{x:.1f} {y:.1f}")
+                continue
+            px, py = pts[i - 1]
+            mx, my = ax + (px + cx) / 2 * r * 0.86, ay + (py + cy) / 2 * r * 0.86
+            d.append(f"Q{mx:.1f} {my:.1f} {x:.1f} {y:.1f}")
+        g.append(f'<path d="{" ".join(d)}" stroke-width="{0.8 if k < rings else 1.2}"/>')
+    g.append("</g>")
+    return "".join(g)
+
+
 def node(x, y, w, h, num, label, accent=False):
     stroke = ACCENT if accent else INK
     return (
@@ -101,6 +136,20 @@ def node(x, y, w, h, num, label, accent=False):
 def hero() -> str:
     w, h = 1200, 460
     b = [paper(w, h)]
+    b.append(web(1184, 16, 190, 90, 180, spokes=7, rings=7))
+    b.append(web(16, 444, 150, 270, 360, spokes=6, rings=6, opacity=0.22))
+    # a spider on a single thread, between the name and the schematic
+    legs = "".join(
+        f'<path d="M0 0Q{side * 9} {dy - 6} {side * 15} {dy + 4}" fill="none" stroke="{INK}" stroke-width="1.6"/>'
+        for side in (-1, 1) for dy in (-6, -2, 2, 6)
+    )
+    b.append(
+        f'<path d="M652 16V118" stroke="{INK}" stroke-width="1" opacity=".55"/>'
+        f'<g transform="translate(652 130) scale(1.35)"><g class="bob">{legs}'
+        f'<ellipse cx="0" cy="-2" rx="5" ry="6" fill="{ACCENT}"/>'
+        f'<ellipse cx="0" cy="8" rx="6.5" ry="8" fill="{ACCENT}"/>'
+        f'<path d="M-3 6L3 12M3 6L-3 12" stroke="{PAPER}" stroke-width="1.2"/></g></g>'
+    )
 
     # Left: identity
     b.append(f'<text x="56" y="72" class="tag">SHEET 01 — PROFILE</text>')
@@ -117,7 +166,7 @@ def hero() -> str:
     # Right: the pipeline schematic  DATA -> RETRIEVE -> GENERATE -> EVALUATE -> GATE -> SHIP
     path = "M775 101H1075V221H775V296H960"
     b.append(f'<path d="{path}" fill="none" stroke="{INK}" stroke-width="1.4"/>')
-    b.append(f'<path d="{path}" fill="none" stroke="{ACCENT}" stroke-width="1.4" class="flow" opacity=".9"/>')
+    b.append(f'<path d="{path}" fill="none" stroke="{BLUE}" stroke-width="1.6" class="flow"/>')
     # feedback loop: evaluate -> data (dashed, upward)
     b.append(f'<path d="M742 196V126" fill="none" stroke="{INK_SOFT}" stroke-width="1.2" stroke-dasharray="3 4" marker-end="url(#ah)"/>')
     b.append(f'<text x="734" y="166" class="mono" font-size="12" fill="{INK_SOFT}" text-anchor="end">fail → fix</text>')
@@ -187,6 +236,7 @@ def stat(x, y, big, small):
 def sheet(num, tag, title, lines, stats, glyph, alt, note=None) -> str:
     w, h = 1200, 330
     b = [paper(w, h)]
+    b.append(web(1184, 16, 110, 90, 180, spokes=6, rings=5, opacity=0.22))
     # sheet number column
     b.append(f'<text x="48" y="64" class="label">SHEET</text>')
     b.append(f'<text x="40" y="186" class="serif" font-size="132" font-weight="700" fill="none" stroke="{ACCENT}" stroke-width="1.6">{num}</text>')
