@@ -69,6 +69,12 @@ I build AI systems, and I don't call one finished until a number says it works a
 | **Quality** | pytest · mypy (strict) · ruff · import-linter · Langfuse |
 | **Ship** | Docker · GitHub Actions · SAP BTP (Cloud Foundry) · Google Cloud Run · Vercel |
 
+<img src="./assets/div-log.svg" alt="05 — Field log" width="100%" />
+
+<img src="./assets/field-log.svg" alt="Field log: contribution grid for the last 12 months with current streak, longest streak, total contributions and language mix. Re-plotted daily from the GitHub API." width="100%" />
+
+<div align="center"><sub>Re-plotted every morning by <a href="./.github/workflows/field-log.yml">a GitHub Action</a> from the GitHub API. No third-party stats services.</sub></div>
+
 <br />
 
 <img src="./assets/revisions.svg" alt="Revision history — A: data analytics. B: computer vision. C: LLM systems, the current revision." width="100%" />

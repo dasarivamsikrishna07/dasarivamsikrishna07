@@ -1,0 +1,43 @@
+name: Re-plot field log
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # 07:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/stats.py", "tools/build.py", ".github/workflows/field-log.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: field-log
+  cancel-in-progress: false
+
+jobs:
+  plot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Plot contributions, streaks and languages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/stats.py
+
+      - name: Commit if the sheet changed
+        run: |
+          git add assets/field-log.svg
+          if git diff --cached --quiet; then
+            echo "field log unchanged"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore: re-plot field log"
+          git push
