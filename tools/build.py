@@ -21,7 +21,7 @@ INK = "#DCE6F2"
 INK_SOFT = "#8B98AD"
 ACCENT = "#FF3B4E"
 ACCENT_TEXT = "#FF5A6A"
-BLUE = "#4F7DFF"
+BLUE = "#4A9EEA"  # steel blue sampled from the avatar suit, brightened
 PANEL = "#1A2540"  # raised surface for headers and cards
 
 MONO = "ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace"
