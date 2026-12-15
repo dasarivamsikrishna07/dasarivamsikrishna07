@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Vamsi Krishna Dasari — AI engineer, LLM systems and data. Schematic: data, retrieve, generate, evaluate, gate, ship.">
+<title>Vamsi Krishna Dasari — AI engineer, LLM systems and data. Schematic: data, retrieve, generate, evaluate, gate, ship.</title>
+<style>
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; }
+  .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+  .label { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; font-size: 13px; letter-spacing: 3px; fill: #5E6878; }
+  .tag { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; font-size: 13px; letter-spacing: 3px; fill: #B23A0B; }
+  .flow { stroke-dasharray: 6 6; animation: march 1.2s linear infinite; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 2.2s ease-out .3s forwards; }
+  @keyframes march { to { stroke-dashoffset: -12; } }
+  @keyframes pulse { 0%,100% { opacity: .25; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.15); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .flow, .pulse { animation: none; }
+    .draw { animation: none; stroke-dashoffset: 0; }
+    .motion { display: none; }
+  }
+</style>
+<defs>
+<pattern id="g" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#E7E0CF" stroke-width="1"/></pattern>
+<pattern id="G" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#g)"/><path d="M60 0H0V60" fill="none" stroke="#D9CEB5" stroke-width="1"/></pattern>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B2A41"/></marker>
+</defs>
+<rect width="1200" height="460" fill="#F3EFE4"/>
+<rect x="16" y="16" width="1168" height="428" fill="url(#G)"/>
+<rect x="10" y="10" width="1180" height="440" fill="none" stroke="#1B2A41" stroke-width="2.5"/>
+<rect x="16" y="16" width="1168" height="428" fill="none" stroke="#1B2A41" stroke-width="1"/>
+<path d="M211 10V16M211 444V450" stroke="#1B2A41" stroke-width="1"/>
+<path d="M405 10V16M405 444V450" stroke="#1B2A41" stroke-width="1"/>
+<path d="M600 10V16M600 444V450" stroke="#1B2A41" stroke-width="1"/>
+<path d="M795 10V16M795 444V450" stroke="#1B2A41" stroke-width="1"/>
+<path d="M989 10V16M989 444V450" stroke="#1B2A41" stroke-width="1"/>
+<text x="113" y="448.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">1</text>
+<text x="308" y="448.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">2</text>
+<text x="503" y="448.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">3</text>
+<text x="697" y="448.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">4</text>
+<text x="892" y="448.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">5</text>
+<text x="1087" y="448.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">6</text>
+<text x="56" y="72" class="tag">SHEET 01 — PROFILE</text>
+<text x="54" y="158" class="serif" font-size="66" font-weight="700" fill="#1B2A41">Vamsi Krishna</text>
+<text x="54" y="232" class="serif" font-size="66" font-style="italic" fill="#E8551F">Dasari.</text>
+<path class="draw" d="M56 252H600" stroke="#1B2A41" stroke-width="1.4" fill="none"/>
+<path d="M56 246V258M600 246V258" stroke="#1B2A41" stroke-width="1"/>
+<text x="58" y="284" class="mono" font-size="14" fill="#1B2A41" letter-spacing="3.5">AI ENGINEER · LLM SYSTEMS · DATA</text>
+<text x="56" y="332" class="serif" font-size="21" font-style="italic" fill="#5E6878">I build AI systems you can measure,</text>
+<text x="56" y="360" class="serif" font-size="21" font-style="italic" fill="#5E6878">and the tests that keep them honest.</text>
+<circle cx="62" cy="406" r="4" fill="#E8551F" class="pulse"/>
+<text x="76" y="410" class="label">NOW — LLM AGENTS FOR ENTERPRISE INTEGRATION</text>
+<path d="M775 101H1075V221H775V296H960" fill="none" stroke="#1B2A41" stroke-width="1.4"/>
+<path d="M775 101H1075V221H775V296H960" fill="none" stroke="#E8551F" stroke-width="1.4" class="flow" opacity=".9"/>
+<path d="M742 196V126" fill="none" stroke="#5E6878" stroke-width="1.2" stroke-dasharray="3 4" marker-end="url(#ah)"/>
+<text x="734" y="166" class="mono" font-size="12" fill="#5E6878" text-anchor="end">fail → fix</text>
+<g class="motion"><circle r="5" fill="#E8551F"><animateMotion dur="7s" repeatCount="indefinite" path="M775 101H1075V221H775V296H960"/></circle></g>
+<text x="925" y="93" class="mono" font-size="12" fill="#5E6878" text-anchor="middle">chunks</text>
+<text x="1087" y="166" class="mono" font-size="12" fill="#5E6878">context</text>
+<text x="925" y="213" class="mono" font-size="12" fill="#5E6878" text-anchor="middle">answer</text>
+<text x="787" y="266" class="mono" font-size="12" fill="#5E6878">score ≥ bar</text>
+<rect x="700" y="76" width="150" height="50" fill="#F3EFE4" stroke="#1B2A41" stroke-width="1.6"/><rect x="704" y="80" width="142" height="42" fill="none" stroke="#1B2A41" stroke-width=".6" opacity=".5"/><text x="712" y="94" class="mono" font-size="12" fill="#B23A0B" letter-spacing="2">01</text><text x="775.0" y="112.0" class="mono" font-size="15" font-weight="700" fill="#1B2A41" text-anchor="middle" letter-spacing="3">DATA</text>
+<rect x="1000" y="76" width="150" height="50" fill="#F3EFE4" stroke="#1B2A41" stroke-width="1.6"/><rect x="1004" y="80" width="142" height="42" fill="none" stroke="#1B2A41" stroke-width=".6" opacity=".5"/><text x="1012" y="94" class="mono" font-size="12" fill="#B23A0B" letter-spacing="2">02</text><text x="1075.0" y="112.0" class="mono" font-size="15" font-weight="700" fill="#1B2A41" text-anchor="middle" letter-spacing="3">RETRIEVE</text>
+<rect x="1000" y="196" width="150" height="50" fill="#F3EFE4" stroke="#1B2A41" stroke-width="1.6"/><rect x="1004" y="200" width="142" height="42" fill="none" stroke="#1B2A41" stroke-width=".6" opacity=".5"/><text x="1012" y="214" class="mono" font-size="12" fill="#B23A0B" letter-spacing="2">03</text><text x="1075.0" y="232.0" class="mono" font-size="15" font-weight="700" fill="#1B2A41" text-anchor="middle" letter-spacing="3">GENERATE</text>
+<rect x="700" y="196" width="150" height="50" fill="#F3EFE4" stroke="#E8551F" stroke-width="1.6"/><rect x="704" y="200" width="142" height="42" fill="none" stroke="#E8551F" stroke-width=".6" opacity=".5"/><text x="712" y="214" class="mono" font-size="12" fill="#B23A0B" letter-spacing="2">04</text><text x="775.0" y="232.0" class="mono" font-size="15" font-weight="700" fill="#1B2A41" text-anchor="middle" letter-spacing="3">EVALUATE</text>
+<path d="M870 280L886 296L870 312L854 296Z" fill="#F3EFE4" stroke="#1B2A41" stroke-width="1.4"/>
+<text x="870" y="330" class="mono" font-size="11" fill="#5E6878" text-anchor="middle" letter-spacing="2">GATE</text>
+<rect x="960" y="278" width="96" height="36" fill="#1B2A41"/>
+<text x="1008" y="301" class="mono" font-size="13" font-weight="700" fill="#F3EFE4" text-anchor="middle" letter-spacing="3">SHIP</text>
+<circle cx="1072" cy="296" r="5" fill="#E8551F" class="pulse"/>
+<rect x="784" y="352" width="384" height="76" fill="#F3EFE4" stroke="#1B2A41" stroke-width="1.4"/>
+<path d="M784 390H1168M912 352V428M1040 352V428" stroke="#1B2A41" stroke-width=".8"/>
+<text x="794" y="366" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">DRAWN BY</text>
+<text x="794" y="383" class="mono" font-size="13" font-weight="700" fill="#1B2A41" letter-spacing="1">V. K. DASARI</text>
+<text x="922" y="366" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">DWG NO.</text>
+<text x="922" y="383" class="mono" font-size="13" font-weight="700" fill="#1B2A41" letter-spacing="1">VKD-001</text>
+<text x="1050" y="366" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">REV</text>
+<text x="1050" y="383" class="mono" font-size="13" font-weight="700" fill="#1B2A41" letter-spacing="1">2026.12</text>
+<text x="794" y="404" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">SCALE</text>
+<text x="794" y="421" class="mono" font-size="13" font-weight="700" fill="#1B2A41" letter-spacing="1">1 : 1</text>
+<text x="922" y="404" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">UNITS</text>
+<text x="922" y="421" class="mono" font-size="13" font-weight="700" fill="#1B2A41" letter-spacing="1">COMMITS</text>
+<text x="1050" y="404" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">STATUS</text>
+<text x="1050" y="421" class="mono" font-size="13" font-weight="700" fill="#B23A0B" letter-spacing="1">SHIPPING</text>
+</svg>
