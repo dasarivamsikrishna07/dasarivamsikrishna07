@@ -378,9 +378,10 @@ def main() -> None:
         "hero.svg": hero(),
         "div-about.svg": divider("01", "ABOUT"),
         "div-work.svg": divider("02", "SELECTED WORK"),
-        "div-builds.svg": divider("03", "SMALLER BUILDS"),
-        "div-bom.svg": divider("04", "BILL OF MATERIALS"),
-        "div-log.svg": divider("05", "FIELD LOG"),
+        "div-lab.svg": divider("03", "CREATIVE LAB"),
+        "div-builds.svg": divider("04", "SMALLER BUILDS"),
+        "div-bom.svg": divider("05", "BILL OF MATERIALS"),
+        "div-log.svg": divider("06", "FIELD LOG"),
         "sheet-ragops.svg": sheet(
             "02", "RAG · EVALUATION · LLMOPS", "RAGOps Lab",
             ["A RAG assistant that confidently quotes last year's policy,",

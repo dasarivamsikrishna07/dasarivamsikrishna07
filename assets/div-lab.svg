@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Section 03: CREATIVE LAB">
+<title>Section 03: CREATIVE LAB</title>
+<style>
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; }
+  .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+  .label { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; font-size: 13px; letter-spacing: 3px; fill: #8B98AD; }
+  .tag { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; font-size: 13px; letter-spacing: 3px; fill: #FF5A6A; }
+  .bob { animation: bob 3.2s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+  .flow { stroke-dasharray: 6 6; animation: march 1.2s linear infinite; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 2.2s ease-out .3s forwards; }
+  @keyframes march { to { stroke-dashoffset: -12; } }
+  @keyframes pulse { 0%,100% { opacity: .25; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.15); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .flow, .pulse, .bob { animation: none; }
+    .draw { animation: none; stroke-dashoffset: 0; }
+    .motion { display: none; }
+  }
+</style>
+<rect width="1200" height="64" fill="#0B1220"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#DCE6F2"/></marker></defs>
+<path d="M24 22V46M1176 22V46" stroke="#DCE6F2" stroke-width="1.2"/>
+<path d="M30 34H464" stroke="#DCE6F2" stroke-width="1" marker-start="url(#a)"/>
+<path d="M736 34H1170" stroke="#DCE6F2" stroke-width="1" marker-end="url(#a)"/>
+<text x="600" y="39" class="mono" font-size="15" font-weight="700" fill="#DCE6F2" text-anchor="middle" letter-spacing="4"><tspan fill="#FF5A6A">03</tspan> — CREATIVE LAB</text>
+</svg>
