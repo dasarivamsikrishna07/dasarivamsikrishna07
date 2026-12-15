@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Import Doctor: offline data-quality engine. 342 tests, 98 percent coverage, four file formats.">
+<title>Import Doctor: offline data-quality engine. 342 tests, 98 percent coverage, four file formats.</title>
+<style>
+  .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; }
+  .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+  .label { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; font-size: 13px; letter-spacing: 3px; fill: #5E6878; }
+  .tag { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace; font-size: 13px; letter-spacing: 3px; fill: #B23A0B; }
+  .flow { stroke-dasharray: 6 6; animation: march 1.2s linear infinite; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 2.2s ease-out .3s forwards; }
+  @keyframes march { to { stroke-dashoffset: -12; } }
+  @keyframes pulse { 0%,100% { opacity: .25; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.15); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .flow, .pulse { animation: none; }
+    .draw { animation: none; stroke-dashoffset: 0; }
+    .motion { display: none; }
+  }
+</style>
+<defs>
+<pattern id="g" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#E7E0CF" stroke-width="1"/></pattern>
+<pattern id="G" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#g)"/><path d="M60 0H0V60" fill="none" stroke="#D9CEB5" stroke-width="1"/></pattern>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B2A41"/></marker>
+</defs>
+<rect width="1200" height="330" fill="#F3EFE4"/>
+<rect x="16" y="16" width="1168" height="298" fill="url(#G)"/>
+<rect x="10" y="10" width="1180" height="310" fill="none" stroke="#1B2A41" stroke-width="2.5"/>
+<rect x="16" y="16" width="1168" height="298" fill="none" stroke="#1B2A41" stroke-width="1"/>
+<path d="M211 10V16M211 314V320" stroke="#1B2A41" stroke-width="1"/>
+<path d="M405 10V16M405 314V320" stroke="#1B2A41" stroke-width="1"/>
+<path d="M600 10V16M600 314V320" stroke="#1B2A41" stroke-width="1"/>
+<path d="M795 10V16M795 314V320" stroke="#1B2A41" stroke-width="1"/>
+<path d="M989 10V16M989 314V320" stroke="#1B2A41" stroke-width="1"/>
+<text x="113" y="318.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">1</text>
+<text x="308" y="318.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">2</text>
+<text x="503" y="318.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">3</text>
+<text x="697" y="318.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">4</text>
+<text x="892" y="318.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">5</text>
+<text x="1087" y="318.5" class="mono" font-size="7" fill="#5E6878" text-anchor="middle">6</text>
+<text x="48" y="64" class="label">SHEET</text>
+<text x="40" y="186" class="serif" font-size="132" font-weight="700" fill="none" stroke="#E8551F" stroke-width="1.6">03</text>
+<path d="M230 40V290" stroke="#1B2A41" stroke-width="1"/>
+<text x="262" y="64" class="tag">DATA QUALITY · OFFLINE · DETERMINISTIC</text>
+<text x="260" y="114" class="serif" font-size="42" font-weight="700" fill="#1B2A41">Import Doctor</text>
+<text x="262" y="150" class="serif" font-size="18" fill="#5E6878">Finds what's wrong in messy CSV, Excel, JSON and XML,</text>
+<text x="262" y="176" class="serif" font-size="18" fill="#5E6878">explains it in plain language and repairs it reversibly.</text>
+<text x="262" y="202" class="serif" font-size="18" fill="#5E6878">Nothing leaves the machine. No AI in the core.</text>
+<text x="262" y="262" class="serif" font-size="38" font-weight="700" fill="#1B2A41">342</text><text x="264" y="282" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">TESTS PASSING</text>
+<text x="462" y="262" class="serif" font-size="38" font-weight="700" fill="#1B2A41">98%</text><text x="464" y="282" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">COVERAGE</text>
+<text x="662" y="262" class="serif" font-size="38" font-weight="700" fill="#1B2A41">4</text><text x="664" y="282" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">FILE FORMATS</text>
+<path d="M860 84V290" stroke="#1B2A41" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="900" y="104" width="270" height="30" fill="#1B2A41"/>
+<text x="908" y="124" class="mono" font-size="12" fill="#F3EFE4">id</text>
+<text x="962" y="124" class="mono" font-size="12" fill="#F3EFE4">date</text>
+<text x="1016" y="124" class="mono" font-size="12" fill="#F3EFE4">email</text>
+<text x="1070" y="124" class="mono" font-size="12" fill="#F3EFE4">qty</text>
+<text x="1124" y="124" class="mono" font-size="12" fill="#F3EFE4">price</text>
+<rect x="900" y="134" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M910 149h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="954" y="134" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<rect x="957" y="137" width="48" height="24" fill="#E8551F" opacity=".18"/>
+<circle cx="999" cy="143" r="3.2" fill="#E8551F" class="pulse"/>
+<path d="M964 149h26" stroke="#E8551F" stroke-width="2"/>
+<rect x="1008" y="134" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1018 149h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1062" y="134" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1072 149h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1116" y="134" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1126 149h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="900" y="164" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M910 179h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="954" y="164" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M964 179h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1008" y="164" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1018 179h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1062" y="164" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<rect x="1065" y="167" width="48" height="24" fill="#E8551F" opacity=".18"/>
+<circle cx="1107" cy="173" r="3.2" fill="#E8551F" class="pulse"/>
+<path d="M1072 179h26" stroke="#E8551F" stroke-width="2"/>
+<rect x="1116" y="164" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1126 179h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="900" y="194" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M910 209h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="954" y="194" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M964 209h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1008" y="194" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<rect x="1011" y="197" width="48" height="24" fill="#E8551F" opacity=".18"/>
+<circle cx="1053" cy="203" r="3.2" fill="#E8551F" class="pulse"/>
+<path d="M1018 209h26" stroke="#E8551F" stroke-width="2"/>
+<rect x="1062" y="194" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1072 209h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1116" y="194" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1126 209h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="900" y="224" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M910 239h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="954" y="224" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M964 239h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1008" y="224" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1018 239h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1062" y="224" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<path d="M1072 239h30" stroke="#5E6878" stroke-width="2" opacity=".55"/>
+<rect x="1116" y="224" width="54" height="30" fill="#F3EFE4" stroke="#1B2A41" stroke-width=".7"/>
+<rect x="1119" y="227" width="48" height="24" fill="#E8551F" opacity=".18"/>
+<circle cx="1161" cy="233" r="3.2" fill="#E8551F" class="pulse"/>
+<path d="M1126 239h26" stroke="#E8551F" stroke-width="2"/>
+<rect x="900" y="104" width="270" height="150" fill="none" stroke="#1B2A41" stroke-width="1.6"/>
+<text x="900" y="278" class="mono" font-size="12" fill="#5E6878" letter-spacing="1.5">DETECT → EXPLAIN → <tspan fill="#B23A0B">REPAIR</tspan> → UNDO</text>
+</svg>
