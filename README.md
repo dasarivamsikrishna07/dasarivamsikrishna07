@@ -53,6 +53,14 @@ Small things made for fun and for people. Click a picture to open it live.
 
 <table>
 <tr>
+<td colspan="2">
+<a href="https://dasarivamsikrishna07.github.io/a-thousand-ways/"><img src="./assets/lab/a-thousand-ways.jpg?v=lab1" alt="A Thousand Ways preview: a glowing heart drawn from I love you in 206 languages" width="100%" /></a>
+<br /><b><a href="https://github.com/dasarivamsikrishna07/a-thousand-ways">A Thousand Ways to Say I Love You</a></b> · <a href="https://dasarivamsikrishna07.github.io/a-thousand-ways/">▶ Open</a>
+<br /><sub>A short animated story that ends in a heart drawn from "I love you" in 206 languages, with a star hiding a note. Open the language list to browse every one.</sub>
+<br /><sub><code>Next.js</code> <code>TypeScript</code> <code>Canvas</code> <code>Wiktionary data</code> <code>Playwright</code></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://dasarivamsikrishna07.github.io/sunflower/"><img src="./assets/lab/sunflower.jpg?v=lab1" alt="Sunflowers preview" width="100%" /></a>
 <br /><b><a href="https://github.com/dasarivamsikrishna07/sunflower">Sunflowers</a></b> · <a href="https://dasarivamsikrishna07.github.io/sunflower/">▶ Open</a>
