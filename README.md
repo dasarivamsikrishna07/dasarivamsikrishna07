@@ -47,7 +47,7 @@ I build AI systems, and I don't call one finished until a number says it works a
 |:-:|---|---|---|
 | ◆ | **[Neon Blocks](https://github.com/dasarivamsikrishna07/Block-Puzzle-Game)** | Falling-block puzzle with neon glow, particles, power-ups, sound and mobile controls; exports to the web. | `Pygame` `Pygbag` |
 | ◆ | **[Age & Gender Prediction](https://github.com/dasarivamsikrishna07/age-gender-prediction)** | Real-time face detection with age and gender prediction from a webcam or an uploaded image. | `Flask` `OpenCV DNN` |
-| ◆ | **[deploy-agent](https://github.com/dasarivamsikrishna07/deploy-agent)** | A tool-using AI agent, deployed on Vercel. | `TypeScript` `Next.js` `eve` |
+| ◆ | **[deploy-agent](https://github.com/dasarivamsikrishna07/deploy-agent)** | Starter AI agent on the eve framework, live on Vercel. | `TypeScript` `Next.js` `eve` |
 | ▤ | **[Amazon Sales Analysis](https://github.com/dasarivamsikrishna07/Amazon_Sales_Analysis)** | Pricing, discount and rating patterns, from cleaning through EDA to dashboards. | `pandas` `SQL` `Power BI` |
 | ▤ | **[Bank Loan Dashboard](https://github.com/dasarivamsikrishna07/bank-loan-dashboard)** | Approval, default-risk and demographic analysis of a loan book. | `Power BI` |
 | ▤ | **[Car Sales Insights](https://github.com/dasarivamsikrishna07/Car_Sales_Analysis)** | Regional, model and customer-segment trends with drill-through. | `Power BI` `Excel` |
