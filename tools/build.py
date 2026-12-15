@@ -12,13 +12,15 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
-PAPER = "#F3EFE4"
-GRID_MINOR = "#E7E0CF"
-GRID_MAJOR = "#D9CEB5"
-INK = "#1B2A41"
-INK_SOFT = "#5E6878"
-ACCENT = "#E8551F"
-ACCENT_TEXT = "#B23A0B"  # 5:1 on paper, for small text
+# Night blueprint. Contrast on PAPER: INK 15:1, INK_SOFT 6.4:1, ACCENT 6.6:1.
+PAPER = "#0B1220"
+GRID_MINOR = "#121B2C"
+GRID_MAJOR = "#1B2740"
+INK = "#DCE6F2"
+INK_SOFT = "#8B98AD"
+ACCENT = "#FF6B2C"
+ACCENT_TEXT = "#FF7A3D"
+PANEL = "#1A2540"  # raised surface for headers and cards
 
 MONO = "ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace"
 SERIF = "Georgia, 'Iowan Old Style', 'Times New Roman', serif"
@@ -134,7 +136,7 @@ def hero() -> str:
     # gate diamond + ship
     b.append(f'<path d="M870 280L886 296L870 312L854 296Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>')
     b.append(f'<text x="870" y="330" class="mono" font-size="11" fill="{INK_SOFT}" text-anchor="middle" letter-spacing="2">GATE</text>')
-    b.append(f'<rect x="960" y="278" width="96" height="36" fill="{INK}"/>')
+    b.append(f'<rect x="960" y="278" width="96" height="36" fill="{ACCENT}"/>')
     b.append(f'<text x="1008" y="301" class="mono" font-size="13" font-weight="700" fill="{PAPER}" text-anchor="middle" letter-spacing="3">SHIP</text>')
     b.append(f'<circle cx="1072" cy="296" r="5" fill="{ACCENT}" class="pulse"/>')
 
@@ -144,7 +146,7 @@ def hero() -> str:
     b.append(f'<path d="M{tx} {ty+38}H{tx+tw}M{tx+128} {ty}V{ty+th}M{tx+256} {ty}V{ty+th}" stroke="{INK}" stroke-width=".8"/>')
     cells = [
         ("DRAWN BY", "V. K. DASARI", 0, 0), ("DWG NO.", "VKD-001", 1, 0), ("REV", "2026.12", 2, 0),
-        ("SCALE", "1 : 1", 0, 1), ("UNITS", "COMMITS", 1, 1), ("STATUS", "SHIPPING", 2, 1),
+        ("BASE", "CHENNAI, IN", 0, 1), ("UNITS", "COMMITS", 1, 1), ("STATUS", "SHIPPING", 2, 1),
     ]
     for k, v, c, r in cells:
         x, y = tx + 10 + c * 128, ty + 14 + r * 38
@@ -230,9 +232,9 @@ def glyph_grid():
     """A spreadsheet with flagged cells being repaired."""
     g = []
     x0, y0, cw, ch, cols, rows = 900, 104, 54, 30, 5, 5
-    g.append(f'<rect x="{x0}" y="{y0}" width="{cw*cols}" height="{ch}" fill="{INK}"/>')
+    g.append(f'<rect x="{x0}" y="{y0}" width="{cw*cols}" height="{ch}" fill="{PANEL}" stroke="{INK}" stroke-width="1"/>')
     for c, hd in enumerate(["id", "date", "email", "qty", "price"]):
-        g.append(f'<text x="{x0+c*cw+8}" y="{y0+20}" class="mono" font-size="12" fill="{PAPER}">{hd}</text>')
+        g.append(f'<text x="{x0+c*cw+8}" y="{y0+20}" class="mono" font-size="12" fill="{INK}">{hd}</text>')
     bad = {(1, 1), (2, 3), (3, 2), (4, 4)}
     for r in range(1, rows):
         for c in range(cols):
@@ -257,7 +259,7 @@ def glyph_pages():
     for i, (name, n) in enumerate(tracks):
         x, y, w, h = 900 + i * 18, 84 + i * 38, 232, 134
         front = i == len(tracks) - 1
-        fill, txt = (INK, PAPER) if front else (PAPER, INK)
+        fill, txt = (PANEL, INK) if front else (PAPER, INK)
         g.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{INK}" stroke-width="1.4"/>')
         g.append(f'<text x="{x+14}" y="{y+24}" class="mono" font-size="12" fill="{ACCENT_TEXT}" letter-spacing="2">{esc(name)}</text>')
         if front:
@@ -284,7 +286,7 @@ def revisions() -> str:
         ("C", "LLM systems", "RAG, evaluation and release gates; agents that do real work. Current revision."),
     ]
     b.append(f'<rect x="{x0}" y="{y0}" width="{rw}" height="{32*4}" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>')
-    b.append(f'<rect x="{x0}" y="{y0}" width="{rw}" height="32" fill="{INK}"/>')
+    b.append(f'<rect x="{x0}" y="{y0}" width="{rw}" height="32" fill="{PANEL}"/>')
     xs = [x0]
     for wd in widths[:-1]:
         xs.append(xs[-1] + wd)
@@ -293,7 +295,7 @@ def revisions() -> str:
     for i in range(1, 4):
         b.append(f'<path d="M{x0} {y0+32*i}H{x0+rw}" stroke="{INK}" stroke-width=".8"/>')
     for x, hd in zip(xs, heads):
-        b.append(f'<text x="{x+14}" y="{y0+21}" class="mono" font-size="11" font-weight="700" fill="{PAPER}" letter-spacing="2.5">{hd}</text>')
+        b.append(f'<text x="{x+14}" y="{y0+21}" class="mono" font-size="11" font-weight="700" fill="{INK}" letter-spacing="2.5">{hd}</text>')
     for i, (rev, focus, what) in enumerate(rows):
         y = y0 + 32 * (i + 1) + 21
         cur = i == len(rows) - 1
@@ -303,6 +305,21 @@ def revisions() -> str:
     b.append(f'<circle cx="{x0+rw-18}" cy="{y0+32*3+16}" r="4.5" fill="{ACCENT}" class="pulse"/>')
     b.append(f'<text x="600" y="{h-30}" class="label" text-anchor="middle">END OF DRAWING · NEXT REVISION IN PROGRESS</text>')
     return svg(w, h, "\n".join(b), "Revision history: A, data analytics. B, computer vision. C, LLM systems (current).")
+
+
+# ---------------------------------------------------------------- contact buttons
+
+def button(label: str, detail: str, glyph: str) -> str:
+    w, h = 340, 64
+    b = [f'<rect width="{w}" height="{h}" fill="{PAPER}"/>',
+         f'<rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" fill="none" stroke="{INK}" stroke-width="1.6"/>',
+         f'<rect x="6" y="6" width="{w-12}" height="{h-12}" fill="none" stroke="{INK}" stroke-width=".6" opacity=".45"/>',
+         f'<rect x="6" y="6" width="52" height="{h-12}" fill="{ACCENT}"/>',
+         f'<text x="32" y="{h/2+8}" class="mono" font-size="22" font-weight="700" fill="{PAPER}" text-anchor="middle">{glyph}</text>',
+         f'<text x="74" y="28" class="mono" font-size="15" font-weight="700" fill="{INK}" letter-spacing="3">{esc(label)}</text>',
+         f'<text x="74" y="47" class="mono" font-size="12" fill="{INK_SOFT}">{esc(detail)}</text>',
+         f'<text x="{w-20}" y="{h/2+7}" class="mono" font-size="18" fill="{ACCENT}" text-anchor="end">↗</text>']
+    return svg(w, h, "\n".join(b), f"{label}: {detail}")
 
 
 def main() -> None:
@@ -340,6 +357,8 @@ def main() -> None:
             "SkillUp Arena: 962 generated lesson pages. 639 DSA problems, 245 GATE pages, 3,088 practice questions.",
             note="PRIVATE REPO"),
         "revisions.svg": revisions(),
+        "btn-linkedin.svg": button("LINKEDIN", "in/vamsikrishna-dasari", "in"),
+        "btn-email.svg": button("EMAIL", "dasarivamsikrishna07@gmail.com", "@"),
     }
     for name, content in files.items():
         (OUT / name).write_text(content, encoding="utf-8")
