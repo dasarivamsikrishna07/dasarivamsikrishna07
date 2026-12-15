@@ -53,7 +53,7 @@
 <circle cx="62" cy="406" r="4" fill="#FF3B4E" class="pulse"/>
 <text x="76" y="410" class="label">NOW — LLM AGENTS FOR ENTERPRISE INTEGRATION</text>
 <path d="M775 101H1075V221H775V296H960" fill="none" stroke="#DCE6F2" stroke-width="1.4"/>
-<path d="M775 101H1075V221H775V296H960" fill="none" stroke="#4F7DFF" stroke-width="1.6" class="flow"/>
+<path d="M775 101H1075V221H775V296H960" fill="none" stroke="#4A9EEA" stroke-width="1.6" class="flow"/>
 <path d="M742 196V126" fill="none" stroke="#8B98AD" stroke-width="1.2" stroke-dasharray="3 4" marker-end="url(#ah)"/>
 <text x="734" y="166" class="mono" font-size="12" fill="#8B98AD" text-anchor="end">fail → fix</text>
 <g class="motion"><circle r="5" fill="#FF3B4E"><animateMotion dur="7s" repeatCount="indefinite" path="M775 101H1075V221H775V296H960"/></circle></g>
