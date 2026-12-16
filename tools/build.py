@@ -409,6 +409,7 @@ def main() -> None:
             "SkillUp Arena: 962 generated lesson pages. 639 DSA problems, 245 GATE pages, 3,088 practice questions.",
             note="PRIVATE REPO"),
         "revisions.svg": revisions(),
+        "btn-portfolio.svg": button("PORTFOLIO", "dasarivamsikrishna07.github.io", "~"),
         "btn-linkedin.svg": button("LINKEDIN", "in/vamsikrishna-dasari", "in"),
         "btn-email.svg": button("EMAIL", "dasarivamsikrishna07@gmail.com", "@"),
     }

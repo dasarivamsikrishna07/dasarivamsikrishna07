@@ -5,6 +5,8 @@
 </div>
 
 <div align="center">
+  <a href="https://dasarivamsikrishna07.github.io/"><img src="./assets/btn-portfolio.svg?v=lab2" alt="Portfolio: dasarivamsikrishna07.github.io" height="56" /></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/vamsikrishna-dasari/"><img src="./assets/btn-linkedin.svg?v=lab2" alt="LinkedIn: in/vamsikrishna-dasari" height="56" /></a>
   &nbsp;
   <a href="mailto:dasarivamsikrishna07@gmail.com"><img src="./assets/btn-email.svg?v=lab2" alt="Email: dasarivamsikrishna07@gmail.com" height="56" /></a>
@@ -20,6 +22,7 @@ I build AI systems, and I don't call one finished until a number says it works a
 
 - **By day:** GenAI engineer building LLM agents, RAG and evaluation for enterprise SAP integration.
 - **On the side:** evaluation tooling, offline data-quality software, and a self-built study library.
+- **Portfolio:** [dasarivamsikrishna07.github.io](https://dasarivamsikrishna07.github.io/) is a galaxy you scroll through, rendered live in the browser with WebGL.
 - **What I care about:** measurable AI, deterministic cores, software that runs offline and keeps data on your machine.
 
 <img src="./assets/div-work.svg?v=lab2" alt="02 — Selected work" width="100%" />
@@ -139,6 +142,8 @@ Small things made for fun and for people. Click a picture to open it live.
 <img src="./assets/revisions.svg?v=lab2" alt="Revision history — A: data analytics. B: computer vision. C: LLM systems, the current revision." width="100%" />
 
 <div align="center">
+  <a href="https://dasarivamsikrishna07.github.io/"><img src="./assets/btn-portfolio.svg?v=lab2" alt="Portfolio: dasarivamsikrishna07.github.io" height="56" /></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/vamsikrishna-dasari/"><img src="./assets/btn-linkedin.svg?v=lab2" alt="LinkedIn: in/vamsikrishna-dasari" height="56" /></a>
   &nbsp;
   <a href="mailto:dasarivamsikrishna07@gmail.com"><img src="./assets/btn-email.svg?v=lab2" alt="Email: dasarivamsikrishna07@gmail.com" height="56" /></a>
