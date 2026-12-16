@@ -93,7 +93,6 @@ Small things made for fun and for people. Click a picture to open it live.
 | | Generative pieces in Python | |
 |:-:|---|---|
 | ✿ | **[Lily bouquet](https://github.com/dasarivamsikrishna07/lily-animation-python)**: oriental lilies opening in 3D, rendered as a vertical reel | `NumPy` `OpenCV` |
-| ✿ | **[Oil portrait](https://github.com/dasarivamsikrishna07/python_portrait)**: paints a photo in curved, edge-aware brushstrokes; when it's done, the eyes follow your cursor | `OpenCV` `NumPy` |
 | ✿ | **[Eye](https://github.com/dasarivamsikrishna07/eye_python)**: thousands of words that drift together into a living eye | `Python` |
 | ✿ | **[ResumeForge](https://github.com/dasarivamsikrishna07/ResumeForge)**: resume builder, ATS checker, mock interviews and aptitude practice for students. **[▶ Open](https://dasarivamsikrishna07.github.io/ResumeForge/)** | `JS` `Node.js` |
 
