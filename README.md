@@ -68,20 +68,6 @@ Small things made for fun and for people. Click a picture to open it live.
 <br /><sub><code>HTML</code> <code>CSS</code> <code>JS</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://dasarivamsikrishna07.github.io/Living-ASCII-Portrait/"><img src="./assets/lab/living-ascii-portrait.jpg?v=lab1" alt="Living ASCII Portrait preview" width="100%" /></a>
-<br /><b><a href="https://github.com/dasarivamsikrishna07/Living-ASCII-Portrait">Living ASCII Portrait</a></b> · <a href="https://dasarivamsikrishna07.github.io/Living-ASCII-Portrait/">▶ Open</a>
-<br /><sub>A portrait built from 20,000 characters that breathes, blinks and ripples under your cursor.</sub>
-<br /><sub><code>Canvas</code> <code>Python</code> <code>Pillow</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://dasarivamsikrishna07.github.io/ASCII-BEYOND/"><img src="./assets/lab/ascii-beyond.jpg?v=lab1" alt="ASCII Beyond preview" width="100%" /></a>
-<br /><b><a href="https://github.com/dasarivamsikrishna07/ASCII-BEYOND">ASCII Beyond</a></b> · <a href="https://dasarivamsikrishna07.github.io/ASCII-BEYOND/">▶ Open</a>
-<br /><sub>Video re-drawn live as coloured ASCII art, frame by frame, in the browser.</sub>
-<br /><sub><code>Vite</code> <code>Canvas</code></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://dasarivamsikrishna07.github.io/birthday_wish/"><img src="./assets/lab/birthday-wish.jpg?v=lab1" alt="Birthday Card preview" width="100%" /></a>
 <br /><b><a href="https://github.com/dasarivamsikrishna07/birthday_wish">Birthday Card</a></b> · <a href="https://dasarivamsikrishna07.github.io/birthday_wish/">▶ Open</a>
 <br /><sub>A six-page birthday card: surprise intro, memory lane, awards and a letter.</sub>
