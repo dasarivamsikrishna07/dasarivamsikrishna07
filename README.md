@@ -22,7 +22,7 @@ I build AI systems, and I don't call one finished until a number says it works a
 
 - **By day:** GenAI engineer building LLM agents, RAG and evaluation for enterprise SAP integration.
 - **On the side:** evaluation tooling, offline data-quality software, and a self-built study library.
-- **Portfolio:** [dasarivamsikrishna07.github.io](https://dasarivamsikrishna07.github.io/) is a galaxy you scroll through, rendered live in the browser with WebGL.
+- **Portfolio:** [dasarivamsikrishna07.github.io](https://dasarivamsikrishna07.github.io/): my projects, experience and resume in one place, set in a snowy mountain valley rendered live in the browser.
 - **What I care about:** measurable AI, deterministic cores, software that runs offline and keeps data on your machine.
 
 <img src="./assets/div-work.svg?v=lab2" alt="02 — Selected work" width="100%" />
@@ -55,6 +55,14 @@ I build AI systems, and I don't call one finished until a number says it works a
 Small things made for fun and for people. Click a picture to open it live.
 
 <table>
+<tr>
+<td colspan="2">
+<a href="https://dasarivamsikrishna07.github.io/python_portrait/"><img src="./assets/lab/oil-painting-studio.jpg?v=lab3" alt="Oil Painting Studio preview: a mountain lake at sunrise repainted as an oil painting in thick, curved brushstrokes" width="100%" /></a>
+<br /><b><a href="https://github.com/dasarivamsikrishna07/python_portrait">Oil Painting Studio</a></b> · <a href="https://dasarivamsikrishna07.github.io/python_portrait/">▶ Open</a>
+<br /><sub>Drop in any photo and watch it painted in oil, stroke by stroke, from the first block-in to the last highlight. It follows Hertzmann's curved-brushstroke method, gives faces a portrait painter's treatment, and runs entirely in your browser, so your photo is never uploaded.</sub>
+<br /><sub><code>JavaScript</code> <code>Canvas</code> <code>MediaPipe</code> <code>Python</code> <code>OpenCV</code></sub>
+</td>
+</tr>
 <tr>
 <td colspan="2">
 <a href="https://dasarivamsikrishna07.github.io/a-thousand-ways/"><img src="./assets/lab/a-thousand-ways.jpg?v=lab2" alt="A Thousand Ways preview: a glowing heart drawn from I love you in 206 languages" width="100%" /></a>
