@@ -57,6 +57,14 @@ Small things made for fun and for people. Click a picture to open it live.
 <table>
 <tr>
 <td colspan="2">
+<a href="https://dasarivamsikrishna07.github.io/everbloom/"><img src="./assets/lab/everbloom.jpg?v=lab3" alt="Everbloom preview: a 3D flower meadow with beds of roses, tulips and lavender either side of a mown path leading to a rose arch, with mountains behind" width="100%" /></a>
+<br /><b><a href="https://github.com/dasarivamsikrishna07/everbloom">Everbloom</a></b> · <a href="https://dasarivamsikrishna07.github.io/everbloom/">▶ Open</a>
+<br /><sub>A 3D garden you plant yourself. Fifteen species of flower bloom from real photographs on living stems, sway in the wind and follow the sun, the weather and the stars through a full day and night. You can share a garden as a link or record it as a video, all in your browser.</sub>
+<br /><sub><code>React</code> <code>Three.js</code> <code>GLSL</code> <code>react-three-fiber</code> <code>Zustand</code> <code>Vite</code></sub>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 <a href="https://dasarivamsikrishna07.github.io/python_portrait/"><img src="./assets/lab/oil-painting-studio.jpg?v=lab3" alt="Oil Painting Studio preview: a mountain lake at sunrise repainted as an oil painting in thick, curved brushstrokes" width="100%" /></a>
 <br /><b><a href="https://github.com/dasarivamsikrishna07/python_portrait">Oil Painting Studio</a></b> · <a href="https://dasarivamsikrishna07.github.io/python_portrait/">▶ Open</a>
 <br /><sub>Drop in any photo and watch it painted in oil, stroke by stroke, from the first block-in to the last highlight. It follows Hertzmann's curved-brushstroke method, gives faces a portrait painter's treatment, and runs entirely in your browser, so your photo is never uploaded.</sub>
