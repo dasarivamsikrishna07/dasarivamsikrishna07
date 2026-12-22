@@ -302,6 +302,43 @@ def glyph_grid():
     return "\n".join(g)
 
 
+def glyph_autograd():
+    """A tiny computation graph: values flow forward, gradients flow back."""
+    g = []
+    nodes = {"x": (910, 130), "W": (910, 236), "@": (1006, 183), "ln": (1086, 183), "L": (1160, 183)}
+    for a, b in [("x", "@"), ("W", "@"), ("@", "ln"), ("ln", "L")]:
+        (x1, y1), (x2, y2) = nodes[a], nodes[b]
+        g.append(f'<path d="M{x1+18} {y1}L{x2-18} {y2}" stroke="{INK}" stroke-width="1.4" class="flow" marker-end="url(#ah)"/>')
+    for a, b in [("L", "ln"), ("ln", "@"), ("@", "W")]:
+        (x1, y1), (x2, y2) = nodes[a], nodes[b]
+        g.append(f'<path d="M{x1-16} {y1+14}Q{(x1+x2)/2} {max(y1, y2)+44} {x2+14} {y2+16}" fill="none" '
+                 f'stroke="{ACCENT}" stroke-width="1.4" stroke-dasharray="4 4"/>')
+    for k, (x, y) in nodes.items():
+        g.append(f'<circle cx="{x}" cy="{y}" r="18" fill="{PANEL if k in "@ln" else PAPER}" stroke="{INK}" stroke-width="1.4"/>')
+        g.append(f'<text x="{x}" y="{y+5}" class="mono" font-size="13" font-weight="700" fill="{INK}" text-anchor="middle">{esc(k)}</text>')
+    g.append(f'<text x="900" y="96" class="mono" font-size="12" fill="{INK_SOFT}" letter-spacing="1.5">FORWARD →</text>')
+    g.append(f'<text x="900" y="300" class="mono" font-size="12" fill="{ACCENT_TEXT}" letter-spacing="1.5">← BACKWARD · CHECKED VS PYTORCH</text>')
+    return "\n".join(g)
+
+
+def glyph_tree():
+    """A repository tree with the files a bug report points to highlighted."""
+    g = []
+    rows = [(0, "django/", False), (1, "db/models/", False), (2, "query.py", True), (2, "sql/compiler.py", True),
+            (1, "forms/", False), (1, "tests/", False), (2, "test_query.py", False)]
+    x0, y0 = 900, 104
+    g.append(f'<text x="{x0}" y="90" class="mono" font-size="12" fill="{INK_SOFT}" letter-spacing="1.5">BUG REPORT → LIKELY FILES</text>')
+    for i, (depth, name, hit) in enumerate(rows):
+        x, y = x0 + depth * 22, y0 + 14 + i * 26
+        if depth:
+            g.append(f'<path d="M{x-14} {y-18}V{y-4}H{x-4}" fill="none" stroke="{INK_SOFT}" stroke-width="1"/>')
+        col = ACCENT_TEXT if hit else (INK_SOFT if name.startswith("test") or name == "tests/" else INK)
+        g.append(f'<text x="{x}" y="{y}" class="mono" font-size="13" fill="{col}">{esc(name)}</text>')
+        if hit:
+            g.append(f'<circle cx="{x-8 if depth == 0 else x + len(name) * 8 + 10}" cy="{y-4}" r="3.4" fill="{ACCENT}" class="pulse"/>')
+    return "\n".join(g)
+
+
 def glyph_pages():
     """A fanned stack of lesson pages across three tracks."""
     g = []
@@ -382,8 +419,27 @@ def main() -> None:
         "div-builds.svg": divider("03", "SMALLER BUILDS"),
         "div-bom.svg": divider("04", "BILL OF MATERIALS"),
         "div-log.svg": divider("05", "FIELD LOG"),
+        "sheet-ferrite.svg": sheet(
+            "02", "RUST · DEEP LEARNING · FROM SCRATCH", "Ferrite",
+            ["A GPT transformer, its autograd engine and the GPT-2 tokenizer,",
+             "written from scratch in Rust: every backward pass derived by",
+             "hand and checked number-for-number against PyTorch."],
+            [("45/45", "OPS MATCH PYTORCH"), ("38", "TESTS PASSING"), ("0", "ML LIBRARIES USED")],
+            glyph_autograd(),
+            "Ferrite: a transformer, autograd engine and GPT-2 tokenizer from scratch in Rust. "
+            "45 of 45 operations match PyTorch, 38 tests, no ML libraries."),
+        "sheet-reposcope.svg": sheet(
+            "03", "CODE SEARCH · RETRIEVAL · EVALUATION", "RepoScope",
+            ["Reads a bug report and finds the files and functions to change:",
+             "a code graph, keyword + embedding search and agents, measured",
+             "on real GitHub issues from SWE-bench Lite."],
+            [("140", "SWE-BENCH ISSUES"), ("3", "RETRIEVERS"), ("42×", "FASTER RE-INDEX")],
+            glyph_tree(),
+            "RepoScope: code localization for bug reports, evaluated on 140 SWE-bench Lite issues, "
+            "three retrievers, incremental re-indexing 42 times faster than a full index.",
+            note="IN PROGRESS"),
         "sheet-ragops.svg": sheet(
-            "02", "RAG · EVALUATION · LLMOPS", "RAGOps Lab",
+            "04","RAG · EVALUATION · LLMOPS", "RAGOps Lab",
             ["A RAG assistant that confidently quotes last year's policy,",
              "and the labelled evaluation, grounded fix and CI release gate",
              "that catch it before it ships."],
@@ -392,7 +448,7 @@ def main() -> None:
             "RAGOps Lab: RAG evaluation and LLMOps. 28 labelled evaluation cases, three configurations, "
             "a release gate in CI that blocks the regression."),
         "sheet-import-doctor.svg": sheet(
-            "03", "DATA QUALITY · OFFLINE · DETERMINISTIC", "Import Doctor",
+            "05", "DATA QUALITY · OFFLINE · DETERMINISTIC", "Import Doctor",
             ["Finds what's wrong in messy CSV, Excel, JSON and XML,",
              "explains it in plain language and repairs it reversibly.",
              "Nothing leaves the machine. No AI in the core."],
@@ -400,7 +456,7 @@ def main() -> None:
             glyph_grid(),
             "Import Doctor: offline data-quality engine. 342 tests, 98 percent coverage, four file formats."),
         "sheet-skillup.svg": sheet(
-            "04", "LEARNING PLATFORM · STATIC · OFFLINE-FIRST", "SkillUp Arena",
+            "06", "LEARNING PLATFORM · STATIC · OFFLINE-FIRST", "SkillUp Arena",
             ["A study library built by one Python script: data structures",
              "and algorithms with runnable, tested solutions, GATE concepts",
              "with worked numericals, and system design."],
