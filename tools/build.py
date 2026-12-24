@@ -421,22 +421,22 @@ def main() -> None:
         "div-log.svg": divider("05", "FIELD LOG"),
         "sheet-ferrite.svg": sheet(
             "02", "RUST · DEEP LEARNING · FROM SCRATCH", "Ferrite",
-            ["A GPT transformer, its autograd engine and the GPT-2 tokenizer,",
-             "written from scratch in Rust: every backward pass derived by",
-             "hand and checked number-for-number against PyTorch."],
-            [("45/45", "OPS MATCH PYTORCH"), ("38", "TESTS PASSING"), ("0", "ML LIBRARIES USED")],
+            ["A deep learning framework written from scratch in Rust: tensor",
+             "engine, autograd, a transformer language model and the GPT-2",
+             "tokenizer. It runs OpenAI's GPT-2 with outputs matching HF."],
+            [("45/45", "OPS MATCH PYTORCH"), ("124M", "GPT-2 RUNS IN RUST"), ("0", "ML LIBRARIES USED")],
             glyph_autograd(),
-            "Ferrite: a transformer, autograd engine and GPT-2 tokenizer from scratch in Rust. "
-            "45 of 45 operations match PyTorch, 38 tests, no ML libraries."),
+            "Ferrite: a deep learning framework from scratch in Rust. 45 of 45 operations match PyTorch, "
+            "and it runs OpenAI's GPT-2 124M with outputs matching Hugging Face. No ML libraries."),
         "sheet-reposcope.svg": sheet(
             "03", "CODE SEARCH · RETRIEVAL · EVALUATION", "RepoScope",
-            ["Reads a bug report and finds the files and functions to change:",
-             "a code graph, keyword + embedding search and agents, measured",
-             "on real GitHub issues from SWE-bench Lite."],
-            [("140", "SWE-BENCH ISSUES"), ("3", "RETRIEVERS"), ("42×", "FASTER RE-INDEX")],
+            ["Reads a GitHub issue and ranks the files that need changing:",
+             "an incremental code index with keyword + embedding search,",
+             "measured on 140 real issues from SWE-bench Lite."],
+            [("65%", "TOP-5 FILE ACCURACY"), ("140", "SWE-BENCH ISSUES"), ("42×", "FASTER RE-INDEX")],
             glyph_tree(),
-            "RepoScope: code localization for bug reports, evaluated on 140 SWE-bench Lite issues, "
-            "three retrievers, incremental re-indexing 42 times faster than a full index.",
+            "RepoScope: ranks the files a GitHub issue needs changed. The right file is in the top 5 "
+            "for 65 percent of 140 SWE-bench Lite issues, up from 11 percent; re-indexing is 42 times faster.",
             note="IN PROGRESS"),
         "sheet-ragops.svg": sheet(
             "04","RAG · EVALUATION · LLMOPS", "RAGOps Lab",
